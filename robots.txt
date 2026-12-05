@@ -2,3 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.personsindustries.com/sitemap.xml
+
+# LLM-readable site summary: https://www.personsindustries.com/llms.txt
